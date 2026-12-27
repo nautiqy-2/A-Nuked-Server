@@ -9,5 +9,11 @@ lancez votre version et une fois dans le menu de Minecraft fermez la fênetre
 
 revenez sur l'explorateur de fichier 
 
-accédez au dossier Version et apres accédez 
+accédez au dossier Version et apres accédez à la versison que vous venez de créer,accédez enfin au dossier "mods"
+
+Après, téléchargez les deux fichiers présents plus haut sur ce site
+
+une fois cela fait, copiez ( CTRL + C , CTRL + V ) le CONTENU de chaque dossier téléchargés dans le dossier mod
+
+après c bon
  
